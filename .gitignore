@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.venv/
+venv/
+
+# Dataset (do not commit)
+Oulab/
+data/
+
+# Generated outputs (example_outputs/ is intentionally committed)
+outputs/
+outputs_all/
